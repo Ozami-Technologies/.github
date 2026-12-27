@@ -4,7 +4,7 @@
 
 <img src="services.png" width="100%" alt="What we do: websites, custom software, mobile apps, UI/UX design, AI automation and WordPress plugins">
 
-<img src="tech.png" width="100%" alt="Technologies: JavaScript, React, HTML5, CSS3, Tailwind, Bootstrap, Sass, PHP, Laravel, Node.js, WordPress, Shopify, Flutter, MySQL, MongoDB, Firebase, Figma, Photoshop, Illustrator">
+<img src="tech.png" width="100%" alt="Technologies: JavaScript, React, HTML5, CSS3, Tailwind, Bootstrap, Sass, PHP, Laravel, Node.js, WordPress, Shopify, Flutter, MySQL, MongoDB, Firebase, Figma, Photoshop, Illustrator, Claude, ChatGPT, Gemini">
 
 <img src="work-title.png" width="100%" alt="Our work">
 
