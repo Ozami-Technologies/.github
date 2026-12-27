@@ -1,6 +1,6 @@
 <a href="https://www.ozami.com.au/"><img src="banner.png" width="100%" alt="Ozami Technologies: websites, software and AI for growing businesses"></a>
 
-<p align="center">Ozami Technologies is a company in Adelaide, Australia, founded in 2026. Our software experience goes back to 2006. We design and build websites, custom software and mobile apps, use AI to take repeat tasks off your team, and stay on after launch.</p>
+<p align="center">Ozami Technologies is a company in Adelaide, Australia, founded in 2026. Our software experience goes back to 2009. We design and build websites, custom software and mobile apps, use AI to take repeat tasks off your team, and stay on after launch.</p>
 
 <img src="services.png" width="100%" alt="What we do: websites, custom software, mobile apps, UI/UX design, AI automation and WordPress plugins">
 
